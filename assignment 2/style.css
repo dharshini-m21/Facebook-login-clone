@@ -1,0 +1,262 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+    background:#f4f6f9;
+    padding:30px;
+    color:#333;
+}
+
+/* TITLE */
+.title{
+    text-align:center;
+    margin-bottom:15px;
+    letter-spacing:2px;
+    color:#222;
+}
+
+/* LEGEND */
+.legend{
+    max-width:1100px;
+    margin:0 auto 20px;
+    padding:12px 15px;
+    background:#2c3e50;
+    color:#fff;
+    border:1px solid #ccc;
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    font-size:14px;
+    justify-content:center;
+}
+
+.legend .box{
+    width:15px;
+    height:15px;
+    display:inline-block;
+    margin-right:6px;
+    border:1px solid #555;
+    vertical-align:middle;
+}
+
+/* TABLE */
+.timetable{
+    width:100%;
+    max-width:1100px;
+    margin:auto;
+    border-collapse:collapse;
+    table-layout:fixed;              /* 🔴 IMPORTANT FIX */
+    background:#fff;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.timetable th,
+.timetable td{
+    border:2px solid #555;
+    padding:10px;
+    text-align:center;
+    font-size:14px;
+    height:60px;                     /* 🔴 Equal box height */
+    vertical-align:middle;           /* 🔴 Center text */
+}
+
+/* HEADER */
+.timetable th{
+    background:#2c3e50;
+    color:#fff;
+}
+
+/* DAY COLUMN */
+.timetable td:first-child{
+    font-weight:bold;
+    background:#2c3e50;
+    color:#fff;
+}
+
+/* EMPTY CELLS */
+.timetable td:empty{
+    background:#fafafa;
+}
+
+/* SUBJECT COLORS */
+.eng{
+    background:#74b9ff;
+    font-weight:bold;
+}
+
+.mat{
+    background:#55efc4;
+    font-weight:bold;
+}
+
+.che{
+    background:#fab1a0;
+    font-weight:bold;
+}
+
+.phy{
+    background:#a29bfe;
+    font-weight:bold;
+}
+
+.lab{
+    background:#ffeaa7;
+    font-weight:bold;
+}
+
+.library{
+    background:#81ecec;
+    font-weight:bold;
+}
+
+.seminar{
+    background:#fd79a8;
+    font-weight:bold;
+}
+
+.sports{
+    background:#00b894;
+    font-weight:bold;
+}
+
+/* LUNCH COLUMN */
+.lunch{
+    background:#f39c12;
+    font-weight:bold;
+    letter-spacing:3px;
+    writing-mode:vertical;        /* 🔴 Vertical text */
+    text-orientation:upright;
+}
+
+/* HOVER (desktop only) */
+@media (hover:hover){
+    .timetable td:hover{
+        background:#ffeaa7;
+        transition:0.3s;
+    }
+}
+
+/* Dark mode body */
+body.dark{
+    background:#000;
+    color:#f5f6fa;
+}
+
+/* Title */
+body.dark .title{
+    color:#ffffff;
+}
+
+/* Legend */
+body.dark .legend{
+    background:#2f3640;
+    border:1px solid #555;
+    color:#f5f6fa;
+}
+
+/* Table */
+body.dark .timetable{
+    background:#2f3640;
+    color:#f5f6fa;
+}
+
+/* Table headers */
+body.dark .timetable th{
+    background:#2f3640;
+    color:#fff;
+}
+
+/* Day column */
+body.dark .timetable td:first-child{
+    background:#2f3640;
+    color:#fff;
+}
+
+/* Table borders */
+body.dark .timetable th,
+body.dark .timetable td{
+    border:2px solid #666;
+}
+
+/* Subject colors (dark friendly) */
+body.dark .eng{ background:#4b7bec; color:#fff; }
+body.dark .mat{ background:#20bf6b; color:#fff; }
+body.dark .che{ background:#eb3b5a; color:#fff; }
+body.dark .phy{ background:#8854d0; color:#fff; }
+body.dark .lab{ background:#f7b731; color:#fff; }
+body.dark .library{ background:#0fb9b1; color:#fff; }
+body.dark .seminar{ background:#e84393; color:#fff; }
+body.dark .sports{ background:#26de81; color:#fff; }
+
+/* Lunch */
+body.dark .lunch{
+    background:#e67e22;
+    color:#fff;
+}
+
+/* Hover effect (dark) */
+@media (hover:hover){
+    body.dark .timetable td:hover{
+        background:#636e72;
+    }
+}
+/* PRINT FRIENDLY */
+@media print{
+    body{
+        background:#fff;
+        padding:0;
+    }
+
+    .legend{
+        display:none;
+    }
+
+    .timetable{
+        box-shadow:none;
+    }
+
+    .timetable th,
+    .timetable td{
+        border:1px solid #000;
+        color:#000;
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    body{
+        padding:15px;
+    }
+
+    .legend{
+        font-size:12px;
+    }
+
+    .timetable th,
+    .timetable td{
+        font-size:12px;
+        padding:6px;
+        height:50px;
+    }
+}
+.toggle-btn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    padding:8px 14px;
+    border:none;
+    background:#2c3e50;
+    color:#fff;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+body.dark .toggle-btn{
+    background:#f1f1f1;
+    color:#000;
+}

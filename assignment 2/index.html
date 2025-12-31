@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Time Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="title">TIME TABLE</h1>
+
+<!-- Legend -->
+<div class="legend">
+    <span class="box eng"></span> English
+    <span class="box mat"></span> Maths
+    <span class="box che"></span> Chemistry
+    <span class="box phy"></span> Physics
+    <span class="box lab"></span> Lab
+    <span class="box library"></span> Library
+    <span class="box seminar"></span> Seminar
+    <span class="box sports"></span> Sports
+</div>
+
+<table class="timetable">
+    <tr>
+        <th>Day / Period</th>
+        <th>I<br>9:30-10:20</th>
+        <th>II<br>10:20-11:10</th>
+        <th>III<br>11:10-12:00</th>
+        <th>12:00-12:40</th>
+        <th>IV<br>12:40-1:30</th>
+        <th>V<br>1:30-2:20</th>
+        <th>VI<br>2:20-3:10</th>
+        <th>VII<br>3:10-4:00</th>
+    </tr>
+
+    <!-- Monday -->
+    <tr>
+        <td>Monday</td>
+        <td class="eng">Eng</td>
+        <td class="mat">Mat</td>
+        <td class="che">Che</td>
+        <td rowspan="6" class="lunch">L<br>U<br>N<br>C<br>H</td>
+        <td colspan="3" class="lab">LAB</td>
+        <td class="phy">Phy</td>
+    </tr>
+
+    <!-- Tuesday -->
+    <tr>
+        <td>Tuesday</td>
+        <td colspan="3" class="lab">LAB</td>
+        <td class="eng">Eng</td>
+        <td class="che">Che</td>
+        <td class="mat">Mat</td>
+        <td class="sports">SPORTS</td>
+    </tr>
+
+    <!-- Wednesday -->
+    <tr>
+        <td>Wednesday</td>
+        <td class="mat">Mat</td>
+        <td class="phy">Phy</td>
+        <td class="eng">Eng</td>
+        <td class="che">Che</td>
+        <td colspan="3" class="library">LIBRARY</td>
+    </tr>
+
+    <!-- Thursday -->
+    <tr>
+        <td>Thursday</td>
+        <td class="phy">Phy</td>
+        <td class="eng">Eng</td>
+        <td class="che">Che</td>
+        <td colspan="3" class="lab">LAB</td>
+        <td class="mat">Mat</td>
+    </tr>
+
+    <!-- Friday -->
+    <tr>
+        <td>Friday</td>
+        <td colspan="3" class="lab">LAB</td>
+        <td class="mat">Mat</td>
+        <td class="che">Che</td>
+        <td class="eng">Eng</td>
+        <td class="phy">Phy</td>
+    </tr>
+
+    <!-- Saturday -->
+    <tr>
+        <td>Saturday</td>
+        <td class="eng">Eng</td>
+        <td class="che">Che</td>
+        <td class="mat">Mat</td>
+        <td colspan="3" class="seminar">SEMINAR</td>
+        <td class="sports">SPORTS</td>
+    </tr>
+</table>
+<button class="toggle-btn" onclick="document.body.classList.toggle('dark')">
+   🌙 Toggle Dark Mode
+</button>
+</body>
+</html>
